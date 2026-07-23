@@ -1,0 +1,122 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica, sans-serif;
+}
+
+body{
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/033/986/561/small/colorful-geometric-background-liquid-color-background-design-fluid-shapes-composition-free-photo.jpg);
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:center;
+    background-attachment:fixed;
+    padding:30px;
+}
+
+.container{
+    width:800px;
+    margin:auto;
+    background:rgba(119, 173, 223, 0.95);
+    padding:35px;
+    border-radius:10px;
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+header{
+    text-align:center;
+    border-bottom:3px solid #0d6efd;
+    padding-bottom:20px;
+    margin-bottom:25px;
+    
+}
+
+header h1{
+    color:#0d6efd;
+    margin-bottom:10px;
+}
+
+header p{
+    margin:5px 0;
+    color:#555;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+section{
+    margin-bottom:25px;
+    padding:15px;
+    background:white;
+    border-radius:8px;
+}
+
+h2{
+    color:#0d6efd;
+    margin-bottom:15px;
+    border-left:5px solid #0d6efd;
+    padding-left:10px;
+}
+
+h3{
+    margin-top:10px;
+    margin-bottom:10px;
+    color:#333;
+}
+
+p{
+    line-height:1.7;
+    text-align:justify;
+}
+
+ul{
+    margin-left:25px;
+    margin-top:10px;
+}
+
+li{
+    margin-bottom:8px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+table th{
+    background:#0d6efd;
+    color:white;
+}
+
+table th,
+table td{
+    border:1px solid #000;
+    padding:12px;
+    text-align:center;
+}
+
+table tr:nth-child(even){
+    background:#f2f2f2;
+}
+
+table tr:hover{
+    background:#dbeafe;
+}
+
+@media(max-width:768px){
+    .container{
+        width:100%;
+        padding:20px;
+    }
+
+    table{
+        font-size:14px;
+    }
+}
+.one,.two,.three,.four,.five,.six{
+    background-color:whitesmoke;
+    padding: 5px;
+    border-radius: 15px;
+    border-color: rgb(6, 6, 6);
+    border-style: solid;
+}
